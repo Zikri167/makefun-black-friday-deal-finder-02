@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="34 real Black Friday and Cyber Monday deals, checked 28 Nov 2026, each with its store, sale price, usual price, discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">BLACK FRIDAY · CYBER MONDAY · 2026</p>
+    <h1>DealHawk</h1>
+    <p class="sub">The Black Friday deal finder that checks whether a deal is really a deal — before you buy it.</p>
+    <div class="stats">
+      <div class="stat"><span class="num" id="stat-deals">–</span><span class="lbl">deals checked</span></div>
+      <div class="stat"><span class="num" id="stat-avg">–</span><span class="lbl">average discount</span></div>
+      <div class="stat"><span class="num" id="stat-saved">–</span><span class="lbl">total savings</span></div>
+      <div class="stat wide"><span class="num small" id="stat-best">–</span><span class="lbl">best deal · <span id="stat-best-price">–</span></span></div>
+    </div>
+    <p class="checked-line" id="checked-line"></p>
+  </div>
+</header>
+
+<main id="view-list">
+  <section class="controls" aria-label="Find deals">
+    <div class="search-row">
+      <input id="q" type="search" placeholder="Search deals — try “AirPods”, “LEGO”, “TV”…" aria-label="Search deals">
+      <label class="sort-label">Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="best">Best deal first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+          <option value="verdict">Verdict: new low first</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-group" id="cat-chips" aria-label="Filter by category"></div>
+    <div class="chip-group" id="store-chips" aria-label="Filter by store"></div>
+    <div class="discount-row">
+      <label for="min-discount">Minimum discount: <strong id="min-label">Any discount</strong></label>
+      <input id="min-discount" type="range" min="0" max="70" step="10" value="0">
+      <button id="clear-filters" type="button">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="verdict-key" aria-label="What the verdict badges mean">
+    <h2>How we judge a deal</h2>
+    <ul>
+      <li><span class="badge v-newlow">NEW LOW</span> — 50%+ off, or the lowest price the source has tracked.</li>
+      <li><span class="badge v-strong">STRONG DEAL</span> — 40–49% off.</li>
+      <li><span class="badge v-good">GOOD DEAL</span> — 20–39% off.</li>
+      <li><span class="badge v-routine">ROUTINE SALE</span> — under 20% off: a real cut, but a small one. We say so instead of hyping it.</li>
+    </ul>
+  </section>
+
+  <p class="count" id="deal-count"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <div id="compare"></div>
+</main>
+
+<main id="view-detail" hidden></main>
+
+<footer>
+  <h2>How DealHawk checks a deal</h2>
+  <p>Every deal on this page was found and checked by our agent on 28 Nov 2026 against the source named on its card — a retailer announcement or a deals roundup that names the store. The card shows the sale price, the usual price, the discount, when it was checked and where the price was read. If a price has moved since, the store's own page is the truth: confirm there before buying.</p>
+  <p>DealHawk is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Kohl's or any brand named here, and it copies no store's design or text. Prices are in US dollars.</p>
+  <p class="fine">Black Friday was 27 Nov 2026 · Cyber Monday is 30 Nov 2026 · DealHawk, built 28 Nov 2026.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
